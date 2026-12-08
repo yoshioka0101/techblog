@@ -4,6 +4,7 @@ date: 2026-12-08
 tags: [cdn, netflix, freebsd, nginx, network]
 category: infrastructure
 author: yoshioka0101
+published: false
 ---
 
 <!-- markdownlint-disable-next-line MD025 -->
